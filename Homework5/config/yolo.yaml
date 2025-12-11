@@ -1,0 +1,16 @@
+train: C:/Users/kojy1/PycharmProjects/PythonProject/Homework5/data/mask_archive/train/images
+val: C:/Users/kojy1/PycharmProjects/PythonProject/Homework5/data/mask_archive/val/images
+test: C:/Users/kojy1/PycharmProjects/PythonProject/Homework5/data/mask_archive/test/images
+
+random_seed: 42
+task: Mask
+batch_size: 4
+l2_reg_lambda: 0.0005
+momentum: 0.9
+lr: 0.001
+max_epochs: 50
+
+names:
+  0: without_mask
+  1: with_mask
+  2: mask_weared_incorrect
